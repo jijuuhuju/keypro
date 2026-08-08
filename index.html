@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KeyPro Issuer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main>
+    <h1>🔑 KeyPro Issuer</h1>
+    <p>KeyProプロジェクトを発行します。</p>
+
+    <input
+      id="projectName"
+      type="text"
+      placeholder="プロジェクト名"
+      value="key"
+    >
+
+    <button id="issueButton">
+      🔑 KeyProを発行
+    </button>
+
+    <p id="status">準備完了</p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
